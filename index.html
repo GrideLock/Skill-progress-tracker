@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skill Progress Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div>
+      <h2>SkillFlow</h2>
+      <p>Learning dashboard</p>
+    </div>
+
+    <nav>
+      <a href="#" class="active">Overview</a>
+      <a href="#">Skills</a>
+      <a href="#">Practice</a>
+      <a href="#">Milestones</a>
+      <a href="#">Settings</a>
+    </nav>
+
+    <div class="focus-box">
+      <span>Current focus</span>
+      <strong>Master JavaScript</strong>
+      <p>one small app daily.</p>
+    </div>
+  </aside>
+
+  <main class="dashboard">
+    <header class="dashboard-header">
+      <div>
+        <h1>Skill Progress Tracker</h1>
+        <p>Track skills, practice hours, confidence level, and completed milestones.</p>
+      </div>
+
+      <button type="button">Add Skill</button>
+    </header>
+
+    <section class="stats-grid">
+      <article class="stat-card">
+        <span>Total Skills</span>
+        <h2 id="total-skills">12</h2>
+        <p>This month</p>
+      </article>
+
+      <article class="stat-card">
+        <span>Practice Hours</span>
+        <h2 id="practice-hours">48</h2>
+        <p>This month</p>
+      </article>
+
+      <article class="stat-card">
+        <span>Completed</span>
+        <h2 id="completed-skills">5</h2>
+        <p>This month</p>
+      </article>
+
+      <article class="stat-card">
+        <span>In Progress</span>
+        <h2 id="progress-skills">7</h2>
+        <p>This month</p>
+      </article>
+    </section>
+
+    <section class="content-grid">
+      <section class="card form-card">
+        <h2>Add Skill</h2>
+
+        <form id="skill-form">
+          <div class="form-group">
+            <label for="skill-name">Skill name</label>
+            <input id="skill-name" type="text" placeholder="JavaScript DOM">
+          </div>
+
+          <div class="form-group">
+            <label for="skill-category">Category</label>
+            <select id="skill-category">
+              <option value="">Choose category</option>
+              <option value="frontend">Frontend</option>
+              <option value="core-js">Core JS</option>
+              <option value="browser-api">Browser API</option>
+              <option value="async-js">Async JS</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="skill-level">Level</label>
+            <select id="skill-level">
+              <option value="">Choose level</option>
+              <option value="learning">Learning</option>
+              <option value="practicing">Practicing</option>
+              <option value="confident">Confident</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="skill-hours">Practice hours</label>
+            <input id="skill-hours" type="number" placeholder="3">
+          </div>
+
+          <div class="form-group">
+            <label for="skill-goal">Goal</label>
+            <input id="skill-goal" type="text" placeholder="Build 5 small apps">
+          </div>
+
+          <button type="submit">Save Skill</button>
+        </form>
+      </section>
+
+      <section class="card list-card">
+        <div class="list-header">
+          <h2>Skills</h2>
+
+          <select id="level-filter">
+            <option value="all">All levels</option>
+            <option value="learning">Learning</option>
+            <option value="practicing">Practicing</option>
+            <option value="confident">Confident</option>
+          </select>
+        </div>
+
+        <ul id="skill-list" class="skill-list">
+          <li>
+            <div class="skill-main">
+              <strong>JavaScript DOM</strong>
+              <span>Frontend</span>
+            </div>
+
+            <span class="level-badge practicing">Practicing</span>
+
+            <div class="skill-progress">
+              <strong>12h</strong>
+              <div class="progress-track">
+                <div class="progress-fill practicing-fill"></div>
+              </div>
+            </div>
+
+            <button type="button">Del</button>
+          </li>
+
+          <li>
+            <div class="skill-main">
+              <strong>Arrays of Objects</strong>
+              <span>Core JS</span>
+            </div>
+
+            <span class="level-badge confident">Confident</span>
+
+            <div class="skill-progress">
+              <strong>9h</strong>
+              <div class="progress-track">
+                <div class="progress-fill confident-fill"></div>
+              </div>
+            </div>
+
+            <button type="button">Del</button>
+          </li>
+        </ul>
+      </section>
+    </section>
+
+    <section class="bottom-grid">
+      <section class="card note-card">
+        <strong>Today</strong>
+        <p>Practice one DOM app and log your hours after finishing.</p>
+      </section>
+
+      <section class="card note-card">
+        <strong>Next milestone</strong>
+        <p>Add search, filters, stats, then localStorage to this tracker.</p>
+      </section>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
