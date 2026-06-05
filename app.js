@@ -29,8 +29,9 @@ function addSkill(){
     const nameValue = skillName.value;
     const categoryValue = skillCategory.value;
     const levelValue = skillLevel.value;
-    const skillPlacticeValue = skillPracticeHours.value;
+    const skillPlacticeValue = Number(skillPracticeHours.value);
     const goalValue = SkillGoal.value;
+
     
     if(nameValue ===""){
         return;
@@ -147,7 +148,7 @@ function calculateStats() {
   let progressCount = 0;
 
   for (let i = 0; i < skills.length; i++) {
-    totalHours = totalHours + skills[i].hours;
+    totalHours = totalHours +skills[i].hours;
 
     if (skills[i].level === "confident") {
       completedCount = completedCount + 1;
